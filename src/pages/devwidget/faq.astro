@@ -4,14 +4,14 @@ import Header from "../../components/Header.astro";
 import Footer from "../../components/Footer.astro";
 const faqs = [
   ["What is DevWidget?", "DevWidget is an Android developer utility application for formatting, encoding, testing and calculation tasks."],
-  ["Does DevWidget work offline?", "The app is described as offline-first and local-processing. Its final behavior should be verified per tool, because some SDK or future service integrations may require a network connection."],
-  ["Is an account required?", "No application account or backend is described for the current product. Account requirements can change if a future app feature is added."],
-  ["Where is data stored?", "Application data and preferences are described as stored locally using MMKV. Data entered into a tool should be assumed to remain subject to the implementation and Android system behavior until individually reviewed."],
+  ["Does DevWidget work offline?", "Yes. All 50 tools run on your device and work without an internet connection. The app uses the internet only to load ads and Google's consent check; while offline, the tools keep working and ads simply don't load."],
+  ["Is an account required?", "No. DevWidget has no account, login or server of its own."],
+  ["Where is data stored?", "Only your theme, favourites, recent tools and ad frequency counters are stored, in the app's private storage on your device. What you type into tools is not saved or sent anywhere. See the privacy policy for details."],
   ["How do I use JSON Formatter?", "Choose a JSON Formatter tool, enter valid JSON and run the formatting operation. Confirm the exact input and output behavior in the installed app."],
   ["How do I decode JWT?", "Open JWT Decoder, paste the JWT value and use the decoder. Decoding does not itself verify that a JWT signature is trusted."],
   ["How does Regex Tester work?", "Enter a regular expression and test text, then review the matching behavior. Regex syntax may follow the implementation library and should be checked for unsupported features."],
   ["How do UUID generation work?", "Open UUID Generator and generate a UUID using the app's generator. The exact UUID version and format must be confirmed in the released implementation."],
-  ["Does DevWidget display advertisements?", "Google Mobile Ads SDK and Google User Messaging Platform are integrated or intended for integration. Advertising behavior and consent options must be reviewed in the final app build."],
+  ["Does DevWidget display advertisements?", "Yes. DevWidget is free and shows Google AdMob ads: a bottom banner, and occasionally a full-screen ad after leaving a tool (at most six a day). Where required, Google's consent form lets you choose, and Settings → Ad privacy options lets you change your choice."],
   ["How can I report bugs?", "Email otalesunil@gmail.com with the app version, Android version, device model and clear reproduction steps. Do not include secrets or private data."],
 ];
 ---

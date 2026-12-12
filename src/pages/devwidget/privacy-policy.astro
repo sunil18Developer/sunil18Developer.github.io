@@ -2,22 +2,114 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Header from "../../components/Header.astro";
 import Footer from "../../components/Footer.astro";
+
+// Source of every statement: DevWidget repo docs/play-store/data-inventory.md (verified against
+// DevWidget 1.0.0 code and Google's disclosure for Google Mobile Ads SDK 25.5.0 on 2026-12-12).
+// Update this page before releasing any change to SDKs, permissions or data handling.
+const DEVELOPER_NAME = "Sunil Otale";
+const CONTACT_EMAIL = "otalesunil@gmail.com";
+const EFFECTIVE_DATE = "12 December 2026";
 ---
-<BaseLayout title="DevWidget Privacy Policy" description="Privacy policy information for the DevWidget Android application." canonical="https://sunil18developer.github.io/devwidget/privacy-policy/">
-  <Header /><main id="main-content"><section class="page-hero"><div class="container"><p class="eyebrow">DevWidget</p><h1>Privacy Policy</h1><p>Last reviewed: 12 December 2026</p></div></section><section class="section"><div class="container prose">
-    <div class="notice"><strong>Draft for legal and implementation review.</strong> The app source and actual SDK configuration must be reviewed before this policy is linked in Google Play or AdMob. No unsupported privacy or legal claim should be published.</div>
-    <h2>Introduction</h2><p>This Privacy Policy describes how DevWidget and related third-party services may handle information. DevWidget is an offline-first Android developer utility application with package identifier <code>com.devwidget</code>.</p>
-    <h2>Information processed by DevWidget</h2><p>DevWidget is designed for local utility processing. Text, parameters and files entered into tools are intended to be processed on the device. The application does not have an application backend. Data required for app settings or preferences may be stored locally using MMKV.</p>
-    <p>This policy does not assume that every tool processes data identically until the implementation is reviewed. A future review should identify any tool that sends data to an external service, device system, or third-party SDK.</p>
-    <h2>Advertising and consent</h2><p>The Google Mobile Ads SDK and Google User Messaging Platform (UMP) are integrated or intended for integration. Advertising and consent SDKs may collect or process device identifiers, IP address, usage and diagnostic information, or other data for ad delivery, fraud prevention, consent handling and measurement. The exact data collection depends on SDK configuration and the user's consent choices.</p>
-    <p>Google test advertising identifiers were used during development. Real AdMob production identifiers must not be assumed. The production AdMob configuration must be added and reviewed before release.</p>
-    <h2>Third-party services</h2><p>Third-party services may process information according to their own privacy policies. Google services such as Google Mobile Ads and UMP can be subject to Google privacy terms. This policy is not a representation that all third-party providers collect the same categories of data.</p>
-    <h2>Local storage and security</h2><p>MMKV may store preferences and application data on the device. Device security, backups and operating-system protections remain the responsibility of the user and the Android platform. Users should not enter sensitive information into an application unless they have reviewed how that specific feature processes it.</p>
-    <h2>Children's privacy</h2><p>The intended audience and age rating require manual verification. The final policy must be reviewed against the Google Play listing, tool functionality and advertising consent configuration.</p>
-    <h2>Analytics and crash reporting</h2><p>No analytics or crash-reporting dependency should be disclosed without reviewing the final application manifest and dependencies. The final implementation review must document whether any SDK is present and whether it collects diagnostic data.</p>
-    <h2>Permissions and network access</h2><p>The application manifest and runtime permission requests must be reviewed against the actual build. Network access should not be categorically described until the manifest, dependencies and SDK behavior have been audited.</p>
-    <h2>Data retention and deletion</h2><p>Locally stored application information can normally be removed by clearing app storage or uninstalling the app. Requests relating to third-party advertising or consent data may need to be handled through the applicable provider and should be described only after configuration review.</p>
-    <h2>Policy changes</h2><p>This policy may be updated when application features or third-party SDK behavior changes. The effective date will be updated when the draft is approved.</p>
-    <h2>Contact</h2><p>Questions about this policy can be sent to <a href="mailto:otalesunil@gmail.com">otalesunil@gmail.com</a>.</p>
+<BaseLayout title="DevWidget Privacy Policy" description="How the DevWidget Android app handles information, including Google AdMob advertising and consent." canonical="https://sunil18developer.github.io/devwidget/privacy-policy/">
+  <Header /><main id="main-content"><section class="page-hero"><div class="container"><p class="eyebrow">DevWidget</p><h1>Privacy Policy</h1><p>Effective date: {EFFECTIVE_DATE}</p></div></section><section class="section"><div class="container prose">
+    <p>This policy explains how the DevWidget Android app ("DevWidget", "the app", package name <code>com.devwidget</code>) handles information. DevWidget is published on Google Play by {DEVELOPER_NAME} ("we", "us", "our"), an individual developer.</p>
+
+    <h2>Summary</h2>
+    <ul>
+      <li>The developer tools in DevWidget run on your device. What you type into them is not sent to us or to anyone else.</li>
+      <li>DevWidget has no account, login or server of its own. We do not collect, receive, sell or rent your personal information.</li>
+      <li>DevWidget shows ads from Google AdMob. To do this, Google's ads software in the app collects some information from your device, such as your IP address, your advertising ID and how you interact with ads. This is described below.</li>
+      <li>You can change your ad choices and delete what DevWidget stores on your device.</li>
+    </ul>
+
+    <h2>1. About DevWidget</h2>
+    <p>DevWidget is a collection of 50 developer utilities, such as JSON formatting, encoding and decoding, hashing, generators, converters and reference tables. The tools work offline. The app needs an internet connection only to show ads and to ask for ad consent where that is required.</p>
+
+    <h2>2. Information you enter into the tools</h2>
+    <p>Text, code, tokens, numbers and other content you type, paste or generate in the tools are processed on your device, only while you use the tool. DevWidget does not save this content, log it, or send it over the internet.</p>
+    <p>When you use these features, the content goes only where you send it:</p>
+    <ul>
+      <li><strong>Copy</strong> places the result on your device's clipboard. DevWidget never reads your clipboard.</li>
+      <li><strong>Share</strong> opens Android's share menu, and the content goes to the app you choose. That app's own privacy policy then applies.</li>
+      <li><strong>Image Converter</strong> lets you choose one photo with Android's photo picker. DevWidget does not ask for access to your photo library. The photo is converted on your device, and the converted file is kept in the app's temporary cache so you can share it.</li>
+    </ul>
+
+    <h2>3. Information stored on your device</h2>
+    <p>DevWidget keeps a small amount of information in the app's private storage on your device:</p>
+    <ul>
+      <li>your theme choice (system, light or dark);</li>
+      <li>the tools you marked as favourites;</li>
+      <li>the tools you used recently;</li>
+      <li>counters used to limit how often full-screen ads appear: how many times you left a tool since the last such ad, when the last one was shown, how many were shown today, and today's date.</li>
+    </ul>
+    <p>This information is not sent to us, and it is excluded from Android cloud backup. It stays until you clear the app's data or uninstall the app.</p>
+
+    <h2>4. Advertising</h2>
+    <p>DevWidget is free and supported by ads. It shows a banner ad at the bottom of the Home and tool screens. Occasionally, after you leave a tool, it shows a full-screen ad, no more than six times a day.</p>
+    <p>Ads are provided by <strong>Google AdMob</strong>, using the Google Mobile Ads SDK built into the app. Google, not DevWidget, collects and processes the information used for ads. According to <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google's published disclosure for this SDK</a>, it automatically collects and shares the following information, for advertising, analytics and fraud prevention purposes:</p>
+    <ul>
+      <li><strong>IP address</strong>, which may be used to estimate your device's general location.</li>
+      <li><strong>App and ad interactions</strong>, such as app launches, taps and video views.</li>
+      <li><strong>Diagnostic information</strong>, such as crash logs, app launch time, hang rate and energy usage.</li>
+      <li><strong>Device identifiers</strong>: your Android advertising ID, app set ID and, if applicable, other identifiers related to accounts signed in on the device.</li>
+    </ul>
+    <p>Google says this information is encrypted in transit using TLS. Depending on your choices and your region, ads may be personalised based on this information, or limited to non-personalised ads.</p>
+    <p>We do not receive this information about you personally. In our AdMob account we see only aggregated reports, such as how many ads were shown and how much they earned.</p>
+    <p>To learn how Google uses this information, see:</p>
+    <ul>
+      <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a></li>
+      <li><a href="https://policies.google.com/technologies/ads">Advertising at Google</a></li>
+      <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+    </ul>
+
+    <h2>5. Advertising ID and consent</h2>
+    <p>The Android <strong>advertising ID</strong> is a resettable identifier provided by Google Play services. DevWidget's ads SDK uses it, through the Android permission <code>com.google.android.gms.permission.AD_ID</code>, for the purposes described above. The ads SDK may also use Android's privacy-preserving advertising APIs (the Topics, attribution and ad ID APIs) where your device supports them.</p>
+    <p>When the app starts with an internet connection, it uses <strong>Google's User Messaging Platform</strong> to check whether your consent is needed for ads. This is required in some regions, for example the European Economic Area, the United Kingdom and Switzerland. If consent is needed, Google's consent form is shown, and your choice is stored on your device. DevWidget does not request any ads until this check allows it. If you are offline, or your choice does not allow ads, the app works normally without ads.</p>
+
+    <h2>6. Third-party services</h2>
+    <ul>
+      <li><strong>Google Mobile Ads SDK (AdMob)</strong>, provided by Google LLC: shows banner and full-screen ads. <a href="https://policies.google.com/technologies/partner-sites">Privacy information</a>.</li>
+      <li><strong>Google User Messaging Platform</strong>, provided by Google LLC: asks for and stores ad consent where required. <a href="https://policies.google.com/privacy">Privacy information</a>.</li>
+    </ul>
+    <p>DevWidget uses no other third-party services. It contains no analytics or crash-reporting tools of its own.</p>
+
+    <h2>7. Network access and permissions</h2>
+    <p>DevWidget uses the internet only through the Google services listed above, to request ads and consent information. None of the 50 tools need the internet, and none of them send what you enter.</p>
+    <p>The app asks for no permissions that need your approval. It does not use your location (GPS), contacts, camera, microphone, phone, SMS, calendar, files or notifications. The permissions it does declare (internet and network state, and the advertising ID and advertising APIs) are used only by the Google services above.</p>
+
+    <h2>8. Data sharing</h2>
+    <p>We do not share your information with anyone, because DevWidget does not send us any. The only information that leaves your device is what Google's ads and consent software collects, as described in sections 4 and 5. Google receives it directly and handles it under its own policies, and may process it in countries other than yours. Content you choose to share is sent to the app you pick in Android's share menu.</p>
+
+    <h2>9. Data retention and deletion</h2>
+    <ul>
+      <li><strong>On your device:</strong> clear DevWidget's data in Android Settings &rarr; Apps &rarr; DevWidget &rarr; Storage, or uninstall the app. This deletes your settings, favourites, recent tools, ad frequency counters, temporary converted images and stored consent choice.</li>
+      <li><strong>Advertising ID:</strong> you can reset or delete your advertising ID in your device's settings. The menu name varies by device, usually Settings &rarr; Privacy &rarr; Ads, or Settings &rarr; Google &rarr; Ads.</li>
+      <li><strong>Information held by Google:</strong> retention and deletion are controlled by Google. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://myadcenter.google.com">My Ad Center</a>.</li>
+    </ul>
+    <p>We hold no information about you on any server, so there is nothing for us to delete. If you have a question, contact us at the address below.</p>
+
+    <h2>10. Your privacy rights</h2>
+    <p>Depending on where you live (for example under the GDPR in the European Economic Area and United Kingdom, or under California and other US state privacy laws), you may have rights to access, correct or delete your personal information, to object to or limit its use, and to withdraw consent. Because we do not collect or hold personal information about you, requests about advertising data are handled by Google, using the links in sections 4 and 9. You can withdraw or change your ad consent at any time, as described in section 12. If you contact us, we will answer and help you reach the right place.</p>
+
+    <h2>11. Children's privacy</h2>
+    <p>DevWidget is a tool for developers, students and testers. It is not directed at children under 13, and we do not knowingly collect information from children. If you believe a child has used DevWidget and has concerns, contact us.</p>
+
+    <h2>12. Security</h2>
+    <p>DevWidget does not transmit your tool content, so it cannot be intercepted in transit. The information listed in section 3 is kept in the app's private storage. On a standard Android device, other apps cannot read that storage. DevWidget does not add its own encryption to it. Google states that the data its ads SDK collects is encrypted in transit.</p>
+
+    <h2>13. Your choices</h2>
+    <ul>
+      <li><strong>Ad consent:</strong> where Google requires a consent choice, open DevWidget &rarr; Settings &rarr; <strong>Ad privacy options</strong> to review or change it at any time. The option appears only where it applies.</li>
+      <li><strong>Personalised ads and your ad profile:</strong> manage them at <a href="https://myadcenter.google.com">myadcenter.google.com</a>.</li>
+      <li><strong>Advertising ID:</strong> reset or delete it in your device settings (see section 9).</li>
+      <li><strong>Stored data:</strong> clear the app's data or uninstall the app (see section 9).</li>
+      <li><strong>Offline use:</strong> the tools work without an internet connection. While the device is offline, ads cannot load.</li>
+    </ul>
+
+    <h2>14. Contact</h2>
+    <p>For questions about this policy or your information, contact {DEVELOPER_NAME} at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
+
+    <h2>15. Changes to this policy</h2>
+    <p>If DevWidget's data practices change, for example a new SDK or feature, we will update this policy and its effective date before the change is released. The current version is always available on this page, which is linked from the app's Google Play listing.</p>
   </div></section></main><Footer />
 </BaseLayout>
