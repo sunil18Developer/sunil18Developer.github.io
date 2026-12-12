@@ -85,7 +85,7 @@ pre { overflow-x: auto; color: #4c6477; font: 500 .9rem/1.8 ui-monospace, SFMono
 .prose h2 { font-size: 1.8rem; margin-top: 44px; }
 .prose h3 { margin-top: 28px; }
 .prose ul, .prose ol { color: var(--muted); }
-.prose a { color: var(--primary); text-decoration: underline; text-underline-offset: 3px; }
+.prose a:not(.button) { color: var(--primary); text-decoration: underline; text-underline-offset: 3px; }
 .notice { border-left: 3px solid #f2cc60; background: rgba(242,204,96,.07); padding: 16px 18px; border-radius: 0 10px 10px 0; }
 
 .tool-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
