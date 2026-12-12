@@ -1,0 +1,23 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Header from "../../components/Header.astro";
+import Footer from "../../components/Footer.astro";
+---
+<BaseLayout title="DevWidget Privacy Policy" description="Privacy policy information for the DevWidget Android application." canonical="https://sunil18developer.github.io/devwidget/privacy-policy/">
+  <Header /><main id="main-content"><section class="page-hero"><div class="container"><p class="eyebrow">DevWidget</p><h1>Privacy Policy</h1><p>Last reviewed: 12 December 2026</p></div></section><section class="section"><div class="container prose">
+    <div class="notice"><strong>Draft for legal and implementation review.</strong> The app source and actual SDK configuration must be reviewed before this policy is linked in Google Play or AdMob. No unsupported privacy or legal claim should be published.</div>
+    <h2>Introduction</h2><p>This Privacy Policy describes how DevWidget and related third-party services may handle information. DevWidget is an offline-first Android developer utility application with package identifier <code>com.devwidget</code>.</p>
+    <h2>Information processed by DevWidget</h2><p>DevWidget is designed for local utility processing. Text, parameters and files entered into tools are intended to be processed on the device. The application does not have an application backend. Data required for app settings or preferences may be stored locally using MMKV.</p>
+    <p>This policy does not assume that every tool processes data identically until the implementation is reviewed. A future review should identify any tool that sends data to an external service, device system, or third-party SDK.</p>
+    <h2>Advertising and consent</h2><p>The Google Mobile Ads SDK and Google User Messaging Platform (UMP) are integrated or intended for integration. Advertising and consent SDKs may collect or process device identifiers, IP address, usage and diagnostic information, or other data for ad delivery, fraud prevention, consent handling and measurement. The exact data collection depends on SDK configuration and the user's consent choices.</p>
+    <p>Google test advertising identifiers were used during development. Real AdMob production identifiers must not be assumed. The production AdMob configuration must be added and reviewed before release.</p>
+    <h2>Third-party services</h2><p>Third-party services may process information according to their own privacy policies. Google services such as Google Mobile Ads and UMP can be subject to Google privacy terms. This policy is not a representation that all third-party providers collect the same categories of data.</p>
+    <h2>Local storage and security</h2><p>MMKV may store preferences and application data on the device. Device security, backups and operating-system protections remain the responsibility of the user and the Android platform. Users should not enter sensitive information into an application unless they have reviewed how that specific feature processes it.</p>
+    <h2>Children's privacy</h2><p>The intended audience and age rating require manual verification. The final policy must be reviewed against the Google Play listing, tool functionality and advertising consent configuration.</p>
+    <h2>Analytics and crash reporting</h2><p>No analytics or crash-reporting dependency should be disclosed without reviewing the final application manifest and dependencies. The final implementation review must document whether any SDK is present and whether it collects diagnostic data.</p>
+    <h2>Permissions and network access</h2><p>The application manifest and runtime permission requests must be reviewed against the actual build. Network access should not be categorically described until the manifest, dependencies and SDK behavior have been audited.</p>
+    <h2>Data retention and deletion</h2><p>Locally stored application information can normally be removed by clearing app storage or uninstalling the app. Requests relating to third-party advertising or consent data may need to be handled through the applicable provider and should be described only after configuration review.</p>
+    <h2>Policy changes</h2><p>This policy may be updated when application features or third-party SDK behavior changes. The effective date will be updated when the draft is approved.</p>
+    <h2>Contact</h2><p>Questions about this policy can be sent to <a href="mailto:otalesunil@gmail.com">otalesunil@gmail.com</a>.</p>
+  </div></section></main><Footer />
+</BaseLayout>

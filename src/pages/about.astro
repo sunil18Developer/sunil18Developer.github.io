@@ -1,0 +1,23 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+---
+<BaseLayout title="About" description="About Sunil Bhagwan Otale, Sunil18Developer, and areas of software development interest." canonical="https://sunil18developer.github.io/about/">
+  <Header />
+  <main id="main-content">
+    <section class="page-hero"><div class="container"><p class="eyebrow">About</p><h1>Developer profile</h1><p>Independent software development across web, mobile and backend technologies.</p></div></section>
+    <section class="section"><div class="container prose">
+      <h2>Introduction</h2>
+      <p>Sunil Bhagwan Otale develops software under the public display name Sunil18Developer. My interests include practical application development, developer tools and accessible, maintainable user experiences.</p>
+      <h2>Technical interests</h2>
+      <ul><li>Java and Spring Boot for backend services</li><li>React and Next.js for web applications</li><li>React Native for mobile applications</li><li>TypeScript for type-safe application development</li><li>Offline-first and local-processing application designs</li></ul>
+      <h2>Development approach</h2>
+      <p>I favor clear project structures, reusable components, deliberate feature scope and straightforward documentation. Public pages only contain information that is suitable for disclosure.</p>
+      <h2>Featured application</h2>
+      <p>DevWidget is the publicly showcased application, providing a collection of practical developer utilities and productivity-focused tools.</p>
+      <div class="actions"><a class="button button-primary" href="/projects/">View my project</a><a class="button button-secondary" href="/contact/">Get in touch</a></div>
+    </div></section>
+  </main>
+  <Footer />
+</BaseLayout>

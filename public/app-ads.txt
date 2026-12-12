@@ -1,0 +1,3 @@
+# Configuration placeholder: replace REPLACE_WITH_REAL_PUBLISHER_ID with the publisher ID from AdMob.
+# This file is not a verified AdMob authorization until the real publisher ID is added.
+google.com, REPLACE_WITH_REAL_PUBLISHER_ID, DIRECT, f08c47fec0942fa0

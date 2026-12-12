@@ -1,16 +1,84 @@
 ---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout
+  title="Sunil18Developer"
+  description="Independent software developer working across Java, Spring Boot, React, React Native, Next.js and TypeScript."
+  canonical="https://sunil18developer.github.io/"
+>
+  <Header />
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Independent software developer</p>
+          <h1>Building useful software for <span>real problems.</span></h1>
+          <p class="lead">I am Sunil Bhagwan Otale, a developer interested in building practical applications across web and Android platforms.</p>
+          <div class="actions">
+            <a class="button button-primary" href="/devwidget/">Explore DevWidget</a>
+            <a class="button button-secondary" href="https://github.com/sunil18Developer" rel="noreferrer">View GitHub</a>
+          </div>
+        </div>
+        <div class="code-card" aria-label="Technology overview">
+          <div class="code-top"><span class="code-dot"></span><span class="code-dot"></span><span class="code-dot"></span></div>
+          <pre><code>{`const developer = {
+  name: "Sunil18Developer",
+  interests: [
+    "Java",
+    "Spring Boot",
+    "React",
+    "React Native",
+    "Next.js",
+    "TypeScript"
+  ],
+  approach: "practical"
+};`}</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">What I build</p>
+          <h2>Focused, maintainable software.</h2>
+        </div>
+        <div class="grid-3">
+          <article class="card"><h3>Web applications</h3><p>Interfaces and applications built with React, Next.js and TypeScript.</p></article>
+          <article class="card"><h3>Android development</h3><p>Offline-friendly mobile experiences built with React Native and Android technologies.</p></article>
+          <article class="card"><h3>Backend systems</h3><p>Server-side applications and APIs using Java and Spring Boot.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Featured application</p>
+          <h2>DevWidget</h2>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <p class="status">In development</p>
+            <h3>DevWidget</h3>
+            <p>A collection of practical developer utilities for formatting, encoding, testing and calculation workflows.</p>
+            <div class="tag-list"><span class="tag">React Native</span><span class="tag">Android</span><span class="tag">Offline-first</span></div>
+            <p><a href="/devwidget/">View DevWidget &rarr;</a></p>
+          </article>
+          <article class="card">
+            <p class="status">Privacy first</p>
+            <h3>Designed around local workflows</h3>
+            <p>DevWidget is presented as an offline-first utility application with local processing and no application backend.</p>
+            <div class="tag-list"><span class="tag">Developer Tools</span><span class="tag">Local-first</span></div>
+            <p><a href="/devwidget/privacy-policy/">Review privacy &rarr;</a></p>
+          </article>
+        </div>
+        <p style="margin-top:24px"><a class="button button-secondary" href="/projects/">View my project</a></p>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

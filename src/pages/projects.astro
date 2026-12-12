@@ -1,0 +1,21 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+---
+<BaseLayout title="My Project" description="View DevWidget, the featured application from Sunil18Developer." canonical="https://sunil18developer.github.io/projects/">
+  <Header />
+  <main id="main-content">
+    <section class="page-hero"><div class="container"><p class="eyebrow">Featured application</p><h1>My Project</h1><p>Building practical developer tools and productivity-focused applications.</p></div></section>
+    <section class="section"><div class="container">
+      <article class="card" style="max-width:760px">
+        <p class="status">In development</p>
+        <h2 style="font-size:2rem">DevWidget</h2>
+        <p>An offline-first Android developer utility application for formatting, encoding, testing and calculation workflows.</p>
+        <div class="tag-list"><span class="tag">React Native</span><span class="tag">Android</span><span class="tag">Offline-first</span><span class="tag">Developer Tools</span></div>
+        <p><a href="/devwidget/">View DevWidget &rarr;</a></p>
+      </article>
+    </div></section>
+  </main>
+  <Footer />
+</BaseLayout>
