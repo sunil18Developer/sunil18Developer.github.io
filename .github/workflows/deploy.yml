@@ -45,6 +45,8 @@ jobs:
           test -f dist/devwidget/terms/index.html
           test -f dist/devwidget/support/index.html
           test -f dist/devwidget/faq/index.html
+      - name: Check privacy policy
+        run: npm run test:privacy
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

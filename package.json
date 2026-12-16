@@ -12,7 +12,8 @@
     "astro": "astro",
     "check": "astro check",
     "lint": "astro check",
-    "validate": "npm run lint && npm run build"
+    "test:privacy": "node --test scripts/check-privacy.mjs",
+    "validate": "npm run lint && npm run build && npm run test:privacy"
   },
   "dependencies": {
     "astro": "^7.5.1"
