@@ -42,7 +42,7 @@ jobs:
           test -f dist/sitemap.xml
           test -f dist/devwidget/index.html
           test -f dist/devwidget/privacy-policy/index.html
-          test -f dist/devwidget/terms/index.html
+          test ! -e dist/devwidget/terms/index.html  # draft Terms must not be published
           test -f dist/devwidget/support/index.html
           test -f dist/devwidget/faq/index.html
       - name: Check privacy policy
