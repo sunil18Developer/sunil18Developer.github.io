@@ -24,6 +24,15 @@ test("is responsive and dated", () => {
   assert.match(html, /name="viewport" content="width=device-width/);
   assert.match(text, /Effective date: \d{1,2} \w+ \d{4}/);
   assert.match(text, /Last updated: \d{1,2} \w+ \d{4}/);
+  // Long identifiers such as com.google.android.gms.permission.AD_ID must wrap
+  // instead of pushing the page sideways on 320 px screens.
+  assert.match(readFileSync("src/styles/global.css", "utf8"), /\.prose code \{[^}]*overflow-wrap: anywhere/);
+});
+
+test("does not publish the draft Terms page", () => {
+  assert.ok(!existsSync("dist/devwidget/terms/index.html"));
+  assert.ok(!html.includes('href="/devwidget/terms/"'));
+  assert.ok(!readFileSync("dist/sitemap.xml", "utf8").includes("/devwidget/terms/"));
 });
 
 test("identifies the app and has a clickable contact address", () => {
